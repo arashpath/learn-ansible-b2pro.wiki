@@ -26,4 +26,4 @@ Priority | Variable Location | Comments
 21 | set_facts / registered vars |
 22 | role (and include_role) params |
 23 | include params |
-24 | extra vars (always win precedence) |
+24 | extra vars (always win precedence) | `ansible-playbook -e` 

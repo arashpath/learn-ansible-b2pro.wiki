@@ -3,7 +3,7 @@
 * [C03: Installing WordPress]()
 * [C04: Ansible Roles](AnsibleRoles)
 * [C05: Parameterizing Playbooks](Parameterizing)
-* [C06: Writing Your Own Modules]()
+* [C06: Writing Your Own Modules](Modules)
 * [C07: Orchestrating AWS]()
 * [C08: Testing with Test Kitchen]()
 * [C09: Advanced Ansible]()
